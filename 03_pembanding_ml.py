@@ -1,7 +1,6 @@
 # %% [markdown]
 # # Pembanding pembelajaran mesin: Gradient Boosting Regressor (scikit-learn)
-# XGBoost tidak tersedia di lingkungan eksekusi (tanpa akses instalasi paket). Model ini memakai algoritme
-# gradient tree boosting yang sama keluarganya (Friedman, 2001) melalui scikit-learn.
+# Model ini memakai algoritma gradient tree boosting yang sama keluarganya (Friedman, 2001) melalui scikit-learn.
 # Rancangan uji identik dengan 02_analisis.py: 12 origin bergulir (latih berakhir Sep 2025 ... Agu 2026),
 # horizon 1-3 bulan rekursif, target uji Okt 2025 - Sep 2026, MASE dengan penskala naif lag-1 data latih.
 # Hiperparameter ditetapkan sebelum evaluasi dan TIDAK disetel pada data uji.
